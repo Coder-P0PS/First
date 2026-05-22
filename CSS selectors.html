@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Selectors</title>
+    <style>
+      body { background: #0f0f23; color: #fff; font-family: 'Segoe UI', sans-serif; }
+      /* Element selector */
+      p {
+        color: #4ecdc4;
+      }
+
+      /* Class selector */
+      .highlight {
+        background: #ff6b6b;
+        color: white;
+        padding: 5px;
+        border-radius: 3px;
+      }
+
+      /* ID selector */
+      #top {
+        color: #ffe66d;
+      }
+
+      /* Group selector */
+      h1,
+      h2 {
+        font-style: italic;
+        color: #a8e6cf;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="top">CSS Selectors</h1>
+    <h2>Group Selector</h2>
+    <p class="highlight">Styled paragraph</p>
+  </body>
+</html>

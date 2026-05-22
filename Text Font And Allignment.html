@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Text, Font & Alignment</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 15px;
+            background: #0f0f23;
+            color: #fff;
+        }
+        
+        .demo-area {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .text-box {
+            background: #1a1a2e;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            border-left: 4px solid #ff6b6b;
+        }
+        
+        .font-family {
+            font-family: "Georgia", serif;
+        }
+        
+        .font-size {
+            font-size: 24px;
+        }
+        
+        .font-weight {
+            font-weight: bold;
+        }
+        
+        .text-align-left {
+            text-align: left;
+            background: #16213e;
+            border-left-color: #4ecdc4;
+        }
+        
+        .text-align-center {
+            text-align: center;
+            background: #16213e;
+            border-left-color: #a8e6cf;
+        }
+        
+        .text-align-right {
+            text-align: right;
+            background: #16213e;
+            border-left-color: #ffe66d;
+        }
+        
+        .line-height {
+            line-height: 2;
+            background: #16213e;
+            border-left-color: #6c5ce7;
+        }
+        
+        .text-decoration-underline {
+            text-decoration: underline;
+            color: #4ecdc4;
+        }
+        
+        .text-decoration-line-through {
+            text-decoration: line-through;
+            color: #fd79a8;
+        }
+        
+        h3 {
+            color: #ffe66d;
+            margin: 20px 0 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">Text, Font & Alignment</h2>
+    
+    <div class="demo-area">
+        <h3>Font Properties</h3>
+        <div class="text-box font-family">
+            font-family: Georgia, serif
+        </div>
+        <div class="text-box font-size">
+            font-size: 24px
+        </div>
+        <div class="text-box font-weight">
+            font-weight: bold
+        </div>
+        
+        <h3>Text Alignment</h3>
+        <div class="text-box text-align-left">
+            text-align: left
+        </div>
+        <div class="text-box text-align-center">
+            text-align: center
+        </div>
+        <div class="text-box text-align-right">
+            text-align: right
+        </div>
+        
+        <h3>Line Height & Decoration</h3>
+        <div class="text-box line-height">
+            line-height: 2<br>
+            This provides more spacing between lines for better readability.
+        </div>
+        <div class="text-box">
+            <span class="text-decoration-underline">text-decoration: underline</span> | 
+            <span class="text-decoration-line-through">text-decoration: line-through</span>
+        </div>
+    </div>
+</body>
+</html>

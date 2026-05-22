@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Styling Images CSS</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 20px;
+        background: #0f0f23;
+        color: #fff;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 20px;
+      }
+
+      .image-box {
+        width: 300px;
+        border: 1px solid #4ecdc4;
+        padding: 15px;
+        border-radius: 10px;
+        background: #1a1a2e;
+      }
+
+      .styled-image {
+        width: 250px;
+        height: 150px;
+        object-fit: cover;
+        border: 4px solid #ff6b6b;
+        border-radius: 10px;
+        margin: 10px 0;
+      }
+
+      .float-image {
+        width: 120px;
+        height: 120px;
+        border: 3px solid #ffe66d;
+        float: left;
+        margin: 0 15px 10px 0;
+        border-radius: 5px;
+      }
+
+      .background-box {
+        width: 250px;
+        height: 150px;
+        background-image: url("img4.jfif");
+        background-size: cover;
+        border: 2px solid #6c5ce7;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+      }
+
+      .circle-image {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 4px solid #a8e6cf;
+        object-fit: cover;
+        margin: 10px 0;
+      }
+
+      .text-content {
+        text-align: left;
+        background: #16213e;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #4ecdc4;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Styling Images CSS</h2>
+
+    <div class="container">
+      <div class="image-box">
+        <h3>1. Basic Styling</h3>
+        <img src="img1.jfif" alt="Styled Image" class="styled-image" />
+        <p>Fixed size, blue border, rounded corners</p>
+      </div>
+
+      <div class="image-box">
+        <h3>2. Float & Text Wrap</h3>
+        <div class="text-content">
+          <img src="img2.jfif" alt="Float Image" class="float-image" />
+          <p style="text-align: right">
+            This image floats left with text wrapping around it. The red border
+            and margin create visual separation from the text content.
+          </p>
+        </div>
+      </div>
+      <div class="image-box">
+        <h3>3. Background Image</h3>
+        <div class="background-box">CSS Background Image</div>
+        <p>Background image with centered text</p>
+      </div>
+
+      <div class="image-box">
+        <h3>4. Circular Image</h3>
+        <img src="img3.jfif" alt="Circular Image" class="circle-image" />
+        <p>Circular crop with green border</p>
+      </div>
+    </div>
+  </body>
+</html>
